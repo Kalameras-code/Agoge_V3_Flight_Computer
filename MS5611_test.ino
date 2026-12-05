@@ -16,5 +16,5 @@ void loop() {
     Serial.printf("%lu,,,ERROR,%d\n",
                   (unsigned long)MS5611time_ms, MS5611error);
   }
-  delay(1000); // bench-only example; not a precise scheduler
+  delay(1000); //
 }
